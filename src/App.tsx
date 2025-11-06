@@ -41,60 +41,80 @@ interface Term {
 
 const terms: Term[] = [
   {
-    term: "Cancer",
-    definition: "A disease caused by uncontrolled growth + spread of abnormal cells resulting from genetic and epigenetic alterations."
+    term: "Alzheimer's Disease",
+    definition: "a progressive brain disorder that slowly destroys memory and thinking skills, eventually leading to the inability to perform daily tasks."
   },
   {
-    term: "Copy Number Gain",
-    definition: "An increase in the number of copies of a DNA segment beyond the normal diploid state"
+    term: "Pathology-Enhanced",
+    definition: "a training strategy where the AI model is taught using synthetic medical images in which diseased areas are intentionally emphasized"
   },
   {
-    term: "Molecular Time",
-    definition: "Mathematically defined as :   Number of mutations present so far / total number of mutations"
+    term: "Pulse Sequence Invariance",
+    definition: "a consistent and reliable analysis of brain MRI scans, even when those scans have been acquired using different machine settings (e.g. T1-weighted vs T2-weighted vs FLAIR)."
   },
   {
-    term: "Driver Mutation",
-    definition: "Mutations that promote cancer development (e.g. Oncogenes, Tumor-Suppressor genes)"
+    term: "beta-amyloid plaques",
+    definition: "abnormal clumps of beta-amyloid protein that build up in the spaces between neurons in the brain, a key pathological hallmark of Alzheimer's disease."
   },
   {
-    term: "Odd ratio",
-    definition: "A measure of association that compares the odds of an event occurring in one group to the odds of it occurring in another group."
+    term: "Neurofibrillary tangles",
+    definition: "intracellular, abnormal protein clumps, primarily of hyperphosphorylated tau protein, that disrupt neuron function"
   },
   {
-    term: "Oncogenesis",
-    definition: "The complex, multi-step process by which normal cells turn into cancerous cells, leading to cancer growth in the body."
+    term: "Hippocampal Atrophy",
+    definition: "the shrinkage of the hippocampus, a brain region vital for memory"
   },
   {
-    term: "Exogenous mutagenic influences",
-    definition: "External environmental agents—such as ultraviolet radiation, chemical carcinogens, or viral infections—that cause mutations in DNA."
+    term: "Posterior Cingulate Cortex Atrophy",
+    definition: "the shrinkage of the posterior cingulate cortex, a brain region crucial for visual processing and memory"
   },
   {
-    term: "APOBEC",
-    definition: "A family of cytidine deaminase enzymes that function in innate immunity by editing nucleic acids, but when dysregulated, they can induce characteristic mutations in human DNA."
+    term: "Domain Shift Problem",
+    definition: "when a model trained on data from a source domain performs poorly on a different but related target domain because their underlying data distributions differ."
   },
   {
-    term: "Defective mismatch pair",
-    definition: "The failure to correct base mispairings during DNA replication, leading to persistent errors and genomic instability."
+    term: "Feature representation learning",
+    definition: "a machine learning process where a system automatically discovers and learns effective ways to transform raw data into a more useful format (a representation) for a specific task"
   },
   {
-    term: "Glioblastoma",
-    definition: "A highly aggressive, malignant brain tumor that originates from astrocytes, showing rapid growth, marked genetic heterogeneity, and a poor prognosis even with aggressive therapy"
+    term: "Anomaly probability maps",
+    definition: "visual representations that indicate the likelihood of an anomaly or pathology at each point in an image."
   },
   {
-    term: "Melanoma",
-    definition: "A malignant tumor arising from melanocytes—the pigment-producing cells of the skin, which is characterized by rapid progression and a high risk of metastasis."
+    term: "MP-RAGE",
+    definition: " Magnetization-Prepared RApid Gradient Echo, a widely used 3D T1-weighted magnetic resonance imaging (MRI) technique known for producing high-resolution brain images quickly and with good tissue contrast."
   },
   {
-    term: "Anaphase",
-    definition: "The stage of cell division during which sister chromatids are separated and pulled towards opposite poles of the cell."
+    term: "T1-weighted",
+    definition: "produces images where fat appears bright and water-based tissues appear dark"
   },
   {
-    term: "-CpG-to-TpG transitions",
-    definition: "Point mutations in which a methylated cytosine in a CpG dinucleotide is deaminated to thymine, converting the CpG into a TpG."
+    term: "T2-weighted",
+    definition: "highlights tissues with high water content, causing fluids, edema, and many pathologies to appear bright, while fat appears bright and muscle appears gray"
   },
   {
-    term: "Bioinformatics pipeline",
-    definition: "A predefined sequence of computational tools and processes that transforms raw biological data, such as genomic sequences, into interpretable, annotated results."
+    term: "FLAIR",
+    definition: "an advanced MRI sequence that suppresses the signal from cerebrospinal fluid (CSF) to better highlight abnormalities in the brain and spinal cord."
+  },
+  {
+    term: "Image Registration",
+    definition: "the process of spatially aligning two or more images of the same scene, taken at different times, viewpoints, or using different sensors, to a common coordinate system."
+  },
+  {
+    term: "Intensity normalization",
+    definition: "a preprocessing technique used to standardize image intensity values"
+  },
+  {
+    term: "Histogram Matching",
+    definition: "an image processing technique that transforms an image's pixel intensity distribution (its histogram) to resemble that of a reference image or a specified target histogram."
+  },
+  {
+    term: "Quantitative MRI",
+    definition: "a technique that measures specific, objective physical properties of tissues"
+  },
+  {
+    term: "Decoupling leakage",
+    definition: "a flaw in an AI model where information about the brain's normal structure (anatomy) incorrectly influences or leaks into its identification of diseased tissue (pathology), and vice versa."
   }
 ];
 
@@ -116,7 +136,7 @@ function App() {
             zIndex: 1000
           }}
         >
-          BMEG3102 Presentation
+          BMEG2001 Group1 Presentation
         </Typography>
         <Container maxWidth="md">
           <Box sx={{ 
